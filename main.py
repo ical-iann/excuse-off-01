@@ -4,7 +4,7 @@ import os
 
 LINE = (
     "Production is down because the cache remembered everything except "
-    "how to forget, and I deployed at 4:59 to give it something new "
+    "how to forget — so I deployed at 4:59 to give it something new "
     "to remember."
 )
 
